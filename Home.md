@@ -1,4 +1,5 @@
-Welcome to the GRAUZAM-NOTAIRE-PARIS-17 wiki!
+Welcome to the 
+[NOTAIRE PARIS 17](https://grauzam-paris.notaires.fr/)GRAUZAM-NOTAIRE-PARIS-17 wiki!
 
 OFFICE NOTARIAL PARIS 17ème
 Notaire Maître Elisabeth GRAUZAM
@@ -16,7 +17,7 @@ Lundi au Jeudi: 9h30 à 12h30 et de 13h30 à 18h00.
 Vendredi: 9h30 à 12h30 et de 13h30 à 16h00.
 
 
-    Prendre rendez vous    
+   [contact notaire paris 17](https://grauzam-paris.notaires.fr/contact) Prendre rendez vous    
 
 
 votre notaire à paris 17 metreo pereire pres de levallois
